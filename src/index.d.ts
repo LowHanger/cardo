@@ -95,6 +95,7 @@ export interface Settings {
     showPinWindowButton: boolean
     collapsedLeftMenu: boolean
     leftMenuWidth: number
+    newsLayout: 'row' | 'grid'
   }
 }
 

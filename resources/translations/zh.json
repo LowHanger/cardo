@@ -60,6 +60,8 @@
   "later": "稍后",
   "check_updates": "检查更新",
   "show_pinWindow_button": "显示固定/取消固定窗口按钮",
+  "show_as_grid": "以网格显示",
+  "show_as_row": "以单行显示",
   "download": "下载",
   "remove_download": "移除下载",
   "downloads": "下载",

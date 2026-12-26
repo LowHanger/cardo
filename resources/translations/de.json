@@ -60,6 +60,8 @@
   "later": "Später",
   "check_updates": "Nach Updates suchen",
   "show_pinWindow_button": "Schaltfläche zum Anheften/Lösen des Fensters anzeigen",
+  "show_as_grid": "Als Raster anzeigen",
+  "show_as_row": "Als Zeile anzeigen",
   "download": "Herunterladen",
   "remove_download": "Download entfernen",
   "downloads": "Downloads",

@@ -16,7 +16,7 @@ export default function EpisodeOverview({ children, wrap = false }: { children: 
     // grid that fills the available width, adding rows as needed
     return (
       <div className="h-fit w-full p-2">
-        <div className="grid grid-cols-[repeat(auto-fill,6rem)] justify-between gap-2">{children}</div>
+        <div className="grid grid-cols-[repeat(auto-fill,6rem)] justify-between gap-x-2 gap-y-4">{children}</div>
       </div>
     )
   }

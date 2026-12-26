@@ -60,6 +60,8 @@
   "later": "Later",
   "check_updates": "Check for updates",
   "show_pinWindow_button": "Show button to pin/unpin window",
+  "show_as_grid": "Show as grid",
+  "show_as_row": "Show as row",
   "download": "Download",
   "remove_download": "Remove download",
   "downloads": "Downloads",

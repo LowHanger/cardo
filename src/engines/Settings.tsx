@@ -151,6 +151,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       showPinWindowButton: false,
       collapsedLeftMenu: true,
       leftMenuWidth: 256,
+      newsLayout: 'row',
     },
   })
 
